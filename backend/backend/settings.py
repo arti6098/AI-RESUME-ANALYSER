@@ -120,6 +120,8 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-GEMINI_API_KEY = "AIzaSyBiu5V674vZ2eGYC8zFcOZAy5LnGvEgBZQ"
+
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
+
 
 CORS_ALLOW_ALL_ORIGINS = True
