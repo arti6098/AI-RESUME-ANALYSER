@@ -1,8 +1,7 @@
-from django.urls import path
-from aligner import views
+from django.contrib import admin
+from django.urls import path, include
 
 urlpatterns = [
-    path("api/analyze/", views.analyze_resume, name="analyze"),
-    path("api/career-path/", views.generate_career_path, name="career_path"),
-   
+    path("admin/", admin.site.urls),
+    path("", include("aligner.urls")),  # 🔥 THIS LINE IS REQUIRED
 ]
